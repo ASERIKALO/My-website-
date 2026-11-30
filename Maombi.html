@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maombi ya Kujiunga</title>
+</head>
+<body>
+
+    <h2>Fomu ya Kujiunga na Shule</h2>
+
+    <form id="formYaMaombi">
+        <label>Jina la mwanafunzi:</label>
+        <input type="text" id="jina" required>
+        <br><br>
+
+        <label>Jina la mzazi:</label>
+        <input type="text" id="mzazi" required>
+        <br><br>
+
+        <label>Namba ya simu:</label>
+        <input type="tel" id="simu" required>
+        <br><br>
+
+        <label>Darasa:</label>
+        <input type="text" id="darasa" required>
+        <br><br>
+
+        <button type="submit">Tuma Maombi</button>
+    </form>
+
+    <hr>
+
+    <h2>Taarifa Zilizopokelewa</h2>
+
+    <div id="taarifa"></div>
+
+    <script>
+        let form = document.getElementById("formYaMaombi");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            let jina = document.getElementById("jina").value;
+            let mzazi = document.getElementById("mzazi").value;
+            let simu = document.getElementById("simu").value;
+            let darasa = document.getElementById("darasa").value;
+
+            document.getElementById("taarifa").innerHTML =
+                "Jina la mwanafunzi: " + jina + "<br>" +
+                "Jina la mzazi: " + mzazi + "<br>" +
+                "Namba ya simu: " + simu + "<br>" +
+                "Darasa: " + darasa;
+
+            form.reset();
+        });
+
+
+      // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyB86_DewZy5S6iZ8hi8Pv7HvvycP-LXPtM",
+  authDomain: "aserikalo-50d35.firebaseapp.com",
+  databaseURL: "};
+https://aserikalo-50d35-default-rtdb.firebaseio.com",
+  projectId: "aserikalo-50d35",
+  storageBucket: "aserikalo-50d35.firebasestorage.app",
+  messagingSenderId: "612475501455",
+  appId: "1:612475501455:web:dc91e81bb42c980004a9fa",
+  measurementId: "G-JCRMMDDMYN"
+    </script>
+
+  
+</body>
+</html>
